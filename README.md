@@ -99,6 +99,7 @@
 - [Machine Learning for Trading](https://github.com/stefan-jansen/machine-learning-for-trading) - Comprehensive ML trading book code.
 - [AI for Trading (Udacity)](https://www.udacity.com/course/ai-for-trading--nd880) - AI trading nanodegree.
 - [Crypto Trading Strategies](https://www.investopedia.com/cryptocurrency-trading-strategies-5213149) - Beginner's guide.
+- [HostDeFi](https://hostdefi.com) — free token-safety scanner grading tokens A+–F from on-chain checks (mint/freeze authority, liquidity, holder concentration) across Solana + 7 EVM chains. Keyless REST API, hosted MCP, x402 endpoints.
 
 ---
 
